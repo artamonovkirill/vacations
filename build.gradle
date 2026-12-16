@@ -8,7 +8,7 @@ repositories {
 
 dependencies {
     implementation 'org.apache.groovy:groovy:6.0.1'
-    implementation 'org.apache.groovy:groovy-json:6.0.0'
+    implementation 'org.apache.groovy:groovy-json:6.0.1'
 
     implementation 'org.apache.groovy:groovy-xml:6.0.1'
     implementation 'org.ccil.cowan.tagsoup:tagsoup:1.2.1'
